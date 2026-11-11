@@ -20,8 +20,12 @@ AI agents need eval suites the same way software needs test suites. "Does the ag
 
 ## Install
 
+The name `tiny-eval` on PyPI belongs to a different evaluation framework, so
+`pip install tiny-eval` would fetch somebody else's code. Install this one
+from the repository instead:
+
 ```bash
-pip install tiny-eval
+pip install git+https://github.com/hussain-alsaibai/tiny-eval.git
 ```
 
 Or grab the single file:
